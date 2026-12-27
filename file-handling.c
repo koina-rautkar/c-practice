@@ -32,4 +32,6 @@ while (fscanf(f,"%d",&x)==1)
 }
 printf("Total is: %d\n",total);
 fclose(f);
+
+return 0;
 }   
