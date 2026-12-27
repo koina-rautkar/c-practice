@@ -24,9 +24,12 @@ if (f== NULL)
     printf("Cannot open file \n");
     return 1;
 }
+int total =0;
 while (fscanf(f,"%d",&x)==1)
 {
     printf("%d\n",x);
+    total += x;
 }
-
+printf("Total is: %d\n",total);
+fclose(f);
 }   
